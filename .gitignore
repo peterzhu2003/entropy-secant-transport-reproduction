@@ -1,0 +1,7 @@
+__pycache__/
+*.py[cod]
+.venv/
+code/build/
+*.log
+manuscript/*
+!manuscript/.gitkeep
